@@ -1,1 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mzala Media | Turning Vision Into Reality | Cape Town</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0d0033;color:#fff}
+a{text-decoration:none;color:#fff}
+.top{background:linear-gradient(90deg,#4B0082,#FF2E9A,#00C2FF);padding:8px 20px;display:flex;justify-content:space-between;font-size:13px;font-weight:700}
+nav{background:rgba(13,0,51,.92);padding:10px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;backdrop-filter:blur(10px)}
+.logo-wrap{display:flex;align-items:center;gap:12px}
+.logo-wrap img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #FF2E9A;box-shadow:0 0 20px #FF2E9A}
+.logo-wrap h1{font-size:20px;line-height:1;letter-spacing:1px}
+.logo-wrap span{display:block;font-size:10px;letter-spacing:2px;background:linear-gradient(90deg,#FF2E9A,#00C2FF,#FFD700);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:900}
+nav .links a{margin-left:18px;font-size:14px;font-weight:700}
+.btn{background:linear-gradient(90deg,#FF2E9A,#FF7A00);color:#fff;padding:14px 26px;border-radius:30px;font-weight:900;display:inline-block;box-shadow:0 5px 20px rgba(255,46,154,.5)}
+.btn2{background:#fff;color:#4B0082;padding:14px 26px;border-radius:30px;font-weight:900;display:inline-block;margin-left:10px}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,0,51,.95),rgba(75,0,130,.35),rgba(0,0,0,.2));z-index:1}
+.hero>div{position:relative;z-index:2;padding:45px 25px;max-width:850px}
+.hero h2{font-size:54px;line-height:1.05}
+.grad-text{background:linear-gradient(90deg,#FF2E9A,#FF7A00,#FFD700,#00C2FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.section{padding:55px 20px;max-width:1150px;margin:auto}
+.section h2{font-size:36px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:22px}
+.grid img{width:100%;height:330px;object-fit:cover;border-radius:18px;border:2px solid #2a0a6b}
+.card{background:linear-gradient(145deg,#1a0055,#2a0a6b);padding:24px;border-radius:20px;border:1px solid #FF2E9A44}
+.card h3{font-size:22px} .card p{margin:12px 0;color:#ddd;line-height:1.6}
+.price{font-size:34px;font-weight:900;color:#FFD700}
+.badge{background:linear-gradient(90deg,#FF2E9A,#FF7A00);font-size:11px;padding:6px 12px;border-radius:20px;font-weight:900}
+form{background:#fff;color:#000;padding:26px;border-radius:18px}
+input,select,textarea{width:100%;padding:14px;margin:8px 0;border:1px solid #ccc;border-radius:12px;font-size:16px}
+footer{background:#0a0026;padding:35px;text-align:center;color:#aaa;font-size:14px;line-height:1.8}
+@media(max-width:700px){.grid{grid-template-columns:1fr 1fr}.hero h2{font-size:38px}nav .links{display:none}.top{font-size:11px}}
+</style>
+</head>
+<body>
 
+<div class="top"><span>MZALA MEDIA — Turning Vision Into Reality</span><span>Cape Town • Travels Around Cape Town</span></div>
+
+<nav>
+  <!-- LOGO TOP LEFT -->
+  <div class="logo-wrap">
+    <img src="logo.png" alt="Mzala Media Logo">
+    <h1>MZALA MEDIA <span>TURNING VISION INTO REALITY</span></h1>
+  </div>
+  <div class="links"><a href="#graduation">Graduations</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#book">Book Now</a></div>
+</nav>
+
+<!-- HERO WITH VIDEO BACKGROUND -->
+<section class="hero">
+  <!-- PUT YOUR VIDEO FILE HERE: name it hero-video.mp4 -->
+  <!-- Use the graduation walking video / drone video you sent -->
+  <video autoplay muted loop playsinline poster="hero-graduation.jpg">
+    <source src="hero-video.mp4" type="video/mp4">
+  </video>
+  <div>
+    <p style="color:#FFD700;font-weight:900;letter-spacing:3px">CAPE TOWN PHOTOGRAPHER & VIDEOGRAPHER</p>
+    <h2>Graduation Memories,<br><span class="grad-text">Captured Like A Movie.</span></h2>
+    <p style="margin:16px 0;font-size:18px;line-height:1.5;color:#eee">I'm Sibalkhulu, founder of Mzala Media. I specialise in Graduation Ceremonies — turning your vision into reality.</p>
+    <a class="btn" href="#graduation">View Graduation Work</a>
+    <a class="btn2" href="#book">Check Availability</a>
+    <p style="font-size:13px;margin-top:16px">⭐ CPUT • UCT • UWC • UNISA • Stellenbosch</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="graduation">
+  <h2>🎓 <span class="grad-text">Graduations</span> — Our Specialty</h2>
+  <p style="color:#ccc;line-height:1.6">Solo portraits, family moments, cap & gown, celebration shots and cinematic highlight videos.</p>
+  <div class="grid">
+    <img src="grad-1.jpg"><img src="grad-2.jpg"><img src="grad-3.jpg">
+    <img src="grad-4.jpg"><img src="grad-5.jpg"><img src="grad-6.jpg">
+    <img src="grad-7.jpg"><img src="grad-8.jpg"><img src="grad-9.jpg">
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services" style="background:#150044;border-radius:22px">
+  <h2>What We <span class="grad-text">Shoot</span></h2>
+  <div class="grid">
+    <div class="card"><h3>🎓 Graduations</h3><p>Our main specialty. Solo, family, full-day + video.</p><b>From R500</b></div>
+    <div class="card"><h3>💍 Weddings</h3><p>Photo + Video, getting ready to reception.</p><b>From R6,500</b></div>
+    <div class="card"><h3>✨ Matric Farewells</h3><p>Arrivals, couples, solo glam + reels.</p><b>From R1,200</b></div>
+    <div class="card"><h3>🎉 Events</h3><p>Birthdays, baby showers, corporate.</p><b>From R1,800</b></div>
+    <div class="card"><h3>👤 Portraits</h3><p>Family, maternity, personal branding.</p><b>From R750</b></div>
+    <div class="card"><h3>🎬 Videography</h3><p>Highlight reels, TikTok/Reels, full-day video.</p><b>From R1,500</b></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <h2>CPUT Summer <span class="grad-text">Graduation Packages</span></h2>
+  <p style="color:#ccc">Real prices from Mzala Media. Final quote depends on hours + location.</p>
+  <div class="grid">
+    <div class="card"><span class="badge">SOLO</span><h3>15 Edited Photos</h3><div class="price">R500</div><p>• 15 Edited photos<br>• Online gallery link<br>• Delivery 7-14 days</p><a class="btn" href="#book">Book This</a></div>
+    <div class="card" style="border:2px solid #FF2E9A"><span class="badge">BEST VALUE</span><h3>35 Edited Photos</h3><div class="price">R1,000</div><p>• 35 Edited photos<br>• FREE A4 Framed Photo<br>• Online gallery link<br>• Shipping excluded</p><a class="btn" href="#book">Book This</a></div>
+    <div class="card"><span class="badge">PREMIUM</span><h3>35 Photos + Photo Book</h3><div class="price">R1,500</div><p>• 35 Edited photos<br>• Photo Book print out<br>• Online gallery link<br>• Shipping excluded</p><a class="btn" href="#book">Book This</a></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" style="background:#150044;border-radius:22px">
+  <h2>How Booking <span class="grad-text">Works</span></h2>
+  <p style="margin-top:15px;line-height:2.1;font-size:17px">1. Check your date — Send form below<br>2. Pay 50% deposit to secure your date<br>3. Shoot day — We capture your vision<br>4. Delivery in 7-14 days via online gallery link</p>
+</section>
+
+<!-- BOOKING -->
+<section class="section" id="book">
+  <h2>Check <span class="grad-text">Availability</span></h2>
+  <p style="color:#ccc;margin-bottom:15px">Tell us your vision — let's turn it into reality.</p>
+  <form>
+    <input placeholder="Your Full Name" required>
+    <input placeholder="Your WhatsApp Number" required>
+    <select><option>🎓 Graduation</option><option>💍 Wedding</option><option>✨ Matric Farewell</option><option>🎉 Event</option><option>👤 Portrait</option><option>🎬 Video Only</option></select>
+    <input type="date">
+    <input placeholder="Location in Cape Town (e.g. CPUT, UCT)">
+    <select><option>Package: R500 - 15 Photos</option><option>Package: R1,000 - 35 Photos + Frame</option><option>Package: R1,500 - 35 Photos + Photo Book</option><option>Need Custom Quote</option></select>
+    <textarea placeholder="Tell us your vision..."></textarea>
+    <button class="btn" style="border:none;width:100%;cursor:pointer">SEND ENQUIRY — CHECK MY DATE</button>
+    <p style="font-size:13px;color:#666;text-align:center;margin-top:10px">Demo version — Real WhatsApp added after client approval.</p>
+  </form>
+</section>
+
+<footer>
+  <div style="display:flex;align-items:center;justify-content:center;gap:10px"><img src="logo.png" style="width:45px;height:45px;border-radius:50%"><b style="color:#fff">MZALA MEDIA</b></div>
+  Turning Vision Into Reality<br>Sibalkhulu | Cape Town | @mzalamediaproduction<br>© 2026 Mzala Media. All rights reserved.
+</footer>
+</body>
+</html>
